@@ -1,0 +1,32 @@
+{
+  "name": "claude-sales-skills",
+  "owner": {
+    "name": "Emiliano Moretti",
+    "url": "https://www.emilianomoretti.com"
+  },
+  "metadata": {
+    "description": "Claude plugins with 14 skills to run a complete B2B sales process, in English and Spanish."
+  },
+  "plugins": [
+    {
+      "name": "sales-starter",
+      "source": "./plugins/sales-starter",
+      "description": "14 skills to run a complete sales process with Claude, from qualifying a lead to renewing an account. In English.",
+      "version": "1.0.0",
+      "author": { "name": "Emiliano Moretti", "url": "https://www.emilianomoretti.com" },
+      "homepage": "https://www.emilianomoretti.com/en/claude-for-sales/",
+      "license": "MIT",
+      "keywords": ["sales", "crm", "proposals", "pipeline", "b2b", "hubspot", "salesforce", "pipedrive"]
+    },
+    {
+      "name": "ventas-starter",
+      "source": "./plugins/ventas-starter",
+      "description": "14 skills para llevar un proceso comercial completo con Claude, desde cualificar un lead hasta renovar una cuenta. En español.",
+      "version": "1.0.1",
+      "author": { "name": "Emiliano Moretti", "url": "https://www.emilianomoretti.com" },
+      "homepage": "https://www.emilianomoretti.com/claude-para-ventas/",
+      "license": "MIT",
+      "keywords": ["ventas", "sales", "crm", "propuestas", "pipeline", "b2b", "español"]
+    }
+  ]
+}
