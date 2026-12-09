@@ -1,0 +1,19 @@
+{
+  "name": "ventas-starter",
+  "version": "1.0.1",
+  "description": "Skills para llevar un proceso comercial completo con Claude: cualificar leads, cargar en el CRM sin duplicados, preparar y procesar llamadas, estimar, armar y revisar propuestas, hacer seguimiento, mantener el pipeline limpio, traspasar, renovar, licitar y crear tus propias skills. Funciona con cualquier CRM, herramienta de notas, correo y documentos que tengas conectados.",
+  "author": {
+    "name": "Emiliano Moretti",
+    "url": "https://www.emilianomoretti.com"
+  },
+  "homepage": "https://www.emilianomoretti.com/claude-para-ventas/",
+  "keywords": [
+    "ventas",
+    "sales",
+    "crm",
+    "propuestas",
+    "pipeline",
+    "prospección",
+    "comercial"
+  ]
+}
