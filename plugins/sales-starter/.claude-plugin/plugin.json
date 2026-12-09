@@ -1,0 +1,20 @@
+{
+  "name": "sales-starter",
+  "version": "1.0.0",
+  "description": "Skills to run a complete sales process with Claude: qualify leads, log to the CRM without duplicates, prep and process calls, estimate, build and review proposals, follow up, keep the pipeline clean, hand off, renew, bid on tenders and create your own skills. Works with whatever CRM, meeting notes, email and docs tools you have connected.",
+  "author": {
+    "name": "Emiliano Moretti",
+    "url": "https://www.emilianomoretti.com"
+  },
+  "homepage": "https://www.emilianomoretti.com/en/claude-for-sales/",
+  "keywords": [
+    "sales",
+    "crm",
+    "proposals",
+    "pipeline",
+    "prospecting",
+    "b2b",
+    "hubspot",
+    "salesforce"
+  ]
+}
