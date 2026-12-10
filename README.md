@@ -36,7 +36,8 @@ I'm Emiliano Moretti. I've been in sales since 2011, and in 2026 I rebuilt my sa
 ### In Claude Code
 
 ```
-/plugin install sales-starter --marketplace morettiemilianomartin-dev/claude-sales-skills
+/plugin marketplace add morettiemilianomartin-dev/claude-sales-skills
+/plugin install sales-starter@claude-sales-skills
 ```
 
 For the Spanish version, use `ventas-starter`.

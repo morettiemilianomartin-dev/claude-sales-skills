@@ -32,10 +32,11 @@ Si usas el plan gratis, descarga las skills sueltas desde https://www.emilianomo
 
 Si tu organización tiene un catálogo de plugins, también se puede publicar ahí.
 
-En Claude Code se instala en un paso:
+En Claude Code se instala en dos pasos:
 
 ```
-/plugin install ventas-starter --marketplace morettiemilianomartin-dev/claude-sales-skills
+/plugin marketplace add morettiemilianomartin-dev/claude-sales-skills
+/plugin install ventas-starter@claude-sales-skills
 ```
 
 ## Antes de usarlo

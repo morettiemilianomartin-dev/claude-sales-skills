@@ -35,7 +35,8 @@ Soy Emiliano Moretti. Vendo desde 2011, y en 2026 rearmé mi proceso comercial s
 ### En Claude Code
 
 ```
-/plugin install ventas-starter --marketplace morettiemilianomartin-dev/claude-sales-skills
+/plugin marketplace add morettiemilianomartin-dev/claude-sales-skills
+/plugin install ventas-starter@claude-sales-skills
 ```
 
 Para la versión en inglés, usa `sales-starter`.

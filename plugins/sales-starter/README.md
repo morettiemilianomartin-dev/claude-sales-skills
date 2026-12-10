@@ -32,10 +32,11 @@ On the free plan, download the individual skills from https://www.emilianomorett
 
 If your organization has a plugin catalog, it can also be published there.
 
-In Claude Code, install it in one step:
+In Claude Code, install it in two steps:
 
 ```
-/plugin install sales-starter --marketplace morettiemilianomartin-dev/claude-sales-skills
+/plugin marketplace add morettiemilianomartin-dev/claude-sales-skills
+/plugin install sales-starter@claude-sales-skills
 ```
 
 ## Before using it
